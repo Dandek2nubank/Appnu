@@ -1,0 +1,7 @@
+{
+  "name": "Nubank Demo Android",
+  "description": "App de demonstração do Nubank com saldo e nome editáveis, fluxo de PIX completo e geração de comprovante realista.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
